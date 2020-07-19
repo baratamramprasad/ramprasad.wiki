@@ -68,7 +68,7 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 
 ## Scalability & Availability
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
-####Note: The ** WebView ** is key component to handle the maximum load and needs to be Benchmarked before other services.
+#### Note: The ** WebView ** is key component to handle the maximum load and needs to be Benchmarked before other services.
 
 ## DevOps:
 #### Code checkin Git and trigger to build Application
