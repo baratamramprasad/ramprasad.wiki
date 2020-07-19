@@ -1,19 +1,19 @@
 #  Welcome to the RemoteDeviceAccessSAAS Application!
 
 ##  USECASES :
-### usecase 1: Tenant on boarding:
+#### usecase 1: Tenant on boarding:
     -Create/Edit/view of tenants who can use the application.
     -Create/Edit/View Users under tenant
     -Usage Analytics
     -Billing
 
-### usecase 1: Authenticate user and authorization on remote Operations:
+#### usecase 1: Authenticate user and authorization on remote Operations:
     -System shall allow only the Authorized users.
     -Assign/Remove the roles to User.
     -Grant/Revoke the access to Device.
     -Privilege On Device Operation(e.g User can access the device,but can not lunch few Applications like Facebook,Bank Apps,Whats Up etc  )
 
-### usecase 2: Device Registration by tenant:
+#### usecase 2: Device Registration by tenant:
      - Registrar the Device.
      - Assign the device control to another user
      - provide the guide lines on installation of DeviceHostService based on Device type.
@@ -32,10 +32,16 @@
 
 
 ## High Level Design
+* The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
 
-[High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
+* RFB protocols
+* Poweshell remoting for windows
+* SH for Linux based system
+*
 
-## Core-Components
+
+
+#### Core-Components
 * WebView
 * DeviceRegistration
 * ReadServer
@@ -43,6 +49,7 @@
 * Cassandra
 * RemoteDeviceHostService
 
+*[High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
 * Openshift vs Kubernetis
