@@ -26,9 +26,16 @@
  User(s) of One tenant can not view the devices of another tenants.Visibility or access of devices are completely within Tenant.It is done with considerations on security.
 
 ## Assumptions 
-1. 
+* Maximum of 100 tenants
+* Each tenant can have max of 100 user
+* Each user can have on average 5 devices.
+
 
 ## Scope:
+ The following features/functionalities are not under the scope
+    * Remoting by Powershell
+    * Remote terminal by SH for Linux systems
+    * lunching of Application with out Preview Screen.
 
 
 ## High Level Design
@@ -51,11 +58,16 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 #### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
+   Postgress is good enough to store about the data for more than 100M devices.But to have high availability of this service, we shall need to have primary and standby postgress service.we shall need to implement the monitoring service to switch over on failures.
+   On the other hand, Cassandra cluster is simple and with minimum 3 nodes, we can get high availability.Also CSQL(Cassandra SQL) is quite similar to SQL and learning curve is shorter for classic RDBMS developers.
 * Openshift vs Kubernetis
-
+   Both are good enough for SaaS deployement.But Open shift is easy to learn and based on kubernetis with its enhanced UI.Undersground technology is same.Both are fine.Both are equallyIy looks good.I prefer openshift for its easy UI.
+ 
+* SpringBoot vs Dropwizard
+  Both are equally good.Dropwizard is very lighter and having lesser foot print.But I prefer Spring Boot for its seamless integration with third party S/w and it provides good unit test frameworks.Being simple to implement the JUNIT, Developer life will be easy to have it.
 
 ## Scalability & Availability
-* Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.
+* Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
 
 ## DevOps:
 #### Code checkin Git and trigger to build Application
@@ -68,6 +80,7 @@ The Jenkin Pipeline shall be defined to handle below scenario.
 ## TestAutomation:
 
 ## Simulation:
+ As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
 
 ## SAAS Rollout Process
 
