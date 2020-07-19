@@ -32,20 +32,20 @@
 
 
 ## Scope:
- The following features/functionalities are not under the scope
-    * Remoting by Powershell
-    * Remote terminal by SH for Linux systems
-    * lunching of Application with out Preview Screen.
+The following features/functionalities are not under the scope
+* Remoting by Powershell
+* Remote terminal by SH for Linux systems
+* lunching of Application with out Preview Screen.
 
 
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
 * [RFB protocols](https://en.wikipedia.org/wiki/RFB_protocol)
-* Poweshell remoting for windows
+* Power shell remoting for windows
 * SH for Linux based system
 
 #### Core-Components
-The following components are  Microservice that are deployed as Opensift Container or POD.Each of the below service can be run as Docker and/or openshift container.
+The following components are  Micro-service that are deployed as Openshift Container or POD.Each of the below service can be run as Docker and/or openshift container.
 * WebView
 * DeviceRegistration
 * ReadServer
@@ -68,6 +68,7 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 
 ## Scalability & Availability
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
+####Note: The ** WebView ** is key component to handle the maximum load and needs to be Benchmarked before other services.
 
 ## DevOps:
 #### Code checkin Git and trigger to build Application
