@@ -32,6 +32,7 @@
 
 
 ## High Level Design
+
 [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 
 ## Core-Components
@@ -43,16 +44,15 @@
 * RemoteDeviceHostService
 
 ## Alternate Designs Considered:
-# RDBMS vs NOSQL
-To persist the ten
+* Postgress vs Cassandra
+* Openshift vs Kubernetis
 
 
-## Scalability 
-
-## Availability
+## Scalability &Availability
+* Every Service components mentioned above shall be scable to handle load and hence designed as Openshift POD to have seamless horizontal scaling and to have service availability.
 
 ## DevOps:
-# Code checkin Git and trigger build process
+# Code checkin Git and trigger to build Application
 
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps/README.md)
 
