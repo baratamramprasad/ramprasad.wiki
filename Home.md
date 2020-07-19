@@ -1,6 +1,6 @@
 #  Welcome to the RemoteDeviceAccessSAAS Application!
 
-##  Outline use cases :
+##  USECASES :
 ### usecase 1: Tenant on boarding:
     -Create/Edit/view of tenants who can use the application.
     -Create/Edit/View Users under tenant
@@ -35,6 +35,12 @@
 [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 
 ## Core-Components
+* WebView
+* DeviceRegistration
+* ReadServer
+* TenantMgmtService
+* Cassandra
+* RemoteDeviceHostService
 
 ## Alternate Designs Considered:
 # RDBMS vs NOSQL
