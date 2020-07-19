@@ -18,9 +18,30 @@
      -Access the device
      -Actions On Device(Remote Operations)
 
-## Design Constraints 
+## High Level Design
+
+
+## Core-Components
+
+##Alternate Designs Considered:
+
+## Constraints 
+
+## Assumptions 
 
 ## Scope
+
+## Scalability 
+
+## Availability
+
+## DevOps:
+
+## TestAutomation:
+
+## Simulation:
+
+## SAAS Rollout Process
 
 
 
