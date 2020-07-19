@@ -47,7 +47,7 @@ To persist the ten
 
 ## DevOps:
 
-[Jenkin use case](./blob/master/DevOps/README.md)
+[Jenkin use case](/ramprasad/blob/master/DevOps/README.md)
 
 ## TestAutomation:
 
