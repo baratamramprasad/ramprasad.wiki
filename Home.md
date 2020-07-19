@@ -24,7 +24,7 @@
 ## Scope
 
 ## High Level Design
-[High Level Design](HD)
+[High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 
 ## Core-Components
 
