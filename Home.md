@@ -82,9 +82,8 @@ The Jenkin Pipeline shall be defined to handle below scenario.
  As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
 
 ## SAAS Rollout Process
-* Define the Git repository for compose file for Rolling out the new image in SAAS env.
-* Maintain the compose file per Env i.e devEnv,StagingEnv or ProdEnv
-* Define Jenkin pipeline that trigger the job to run Compose file on any checkin compose file.
+The following practice is initially laid out,but it shall needs to be improves contineously based on learning from the ongoing/future releases.
+* [Best Practices for Git Branching Strategies]()
 
 
 
