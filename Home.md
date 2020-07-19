@@ -17,19 +17,21 @@
      -List the all registered devices.
      -Access the device
      -Actions On Device(Remote Operations)
+## Constraints 
+
+## Assumptions 
+
+## Scope
 
 ## High Level Design
 
 
 ## Core-Components
 
-##Alternate Designs Considered:
+## Alternate Designs Considered:
+# RDBMS vs NOSQL
+To persist the ten
 
-## Constraints 
-
-## Assumptions 
-
-## Scope
 
 ## Scalability 
 
