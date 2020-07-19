@@ -7,6 +7,11 @@
     -Usage Analytics
     -Billing
 
+### usecase 1: Authenticate user and authorization on remote Operations:
+    -System shall allow only the Authorized users.
+    -Assign/Remove the roles to User.
+    -Grant/Revoke the access to Device.
+    -Privilege On Device Operation(e.g User can access the device,but can not lunch few Applications like Facebook,Bank Apps,Whats Up etc  )
 
 ### usecase 2: Device Registration by tenant:
      - Registrar the Device.
@@ -18,10 +23,13 @@
      -Access the device
      -Actions On Device(Remote Operations)
 ## Constraints 
+ User(s) of One tenant can not view the devices of another tenants.Visibility or access of devices are completely within Tenant.It is done with considerations on security.
 
 ## Assumptions 
+1. 
 
-## Scope
+## Scope:
+
 
 ## High Level Design
 [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
