@@ -38,12 +38,16 @@
 * SH for Linux based system
 
 #### Core-Components
+The following components are  Microservice that are deployed as Opensift Container or POD.Each of the below service can be run as Docker and/or openshift container.
 * WebView
 * DeviceRegistration
 * ReadServer
 * TenantMgmtService
 * Cassandra
-* RemoteDeviceHostService
+
+The following service shall be designed to run on Android, IPhone,Windows or mac-OS.
+* [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService/README.md)
+
 #### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
@@ -54,12 +58,12 @@
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.
 
 ## DevOps:
-# Code checkin Git and trigger to build Application
+#### Code checkin Git and trigger to build Application
 The Jenkin Pipeline shall be defined to handle below scenario.
 
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps/README.md)
 
-# [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT/README.md)
+#### [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT/README.md)
 
 ## TestAutomation:
 
