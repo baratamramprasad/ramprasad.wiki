@@ -46,8 +46,11 @@ To persist the ten
 ## Availability
 
 ## DevOps:
+# Code checkin Git and trigger build process
 
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps/README.md)
+
+# [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT)
 
 ## TestAutomation:
 
