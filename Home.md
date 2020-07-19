@@ -44,8 +44,7 @@
 * TenantMgmtService
 * Cassandra
 * RemoteDeviceHostService
-
-* [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
+#### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
 * Openshift vs Kubernetis
