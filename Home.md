@@ -1,6 +1,6 @@
 #  Welcome to the RemoteDeviceAccessSAAS Application!
 
-##  Outline use cases and constraints:
+##  Outline use cases :
 ### usecase 1: Tenant on boarding:
     -Create/Edit/view of tenants who can use the application.
     -Create/Edit/View Users under tenant
@@ -17,6 +17,11 @@
      -List the all registered devices.
      -Access the device
      -Actions On Device(Remote Operations)
+
+## Design Constraints 
+
+## Scope
+
 
 
 
