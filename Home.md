@@ -30,13 +30,11 @@
 * Each tenant can have max of 100 user
 * Each user can have on average 5 devices.
 
-
 ## Scope:
 The following features/functionalities are not under the scope
 * Remoting by Powershell
 * Remote terminal by SH for Linux systems
 * lunching of Application with out Preview Screen.
-
 
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
@@ -84,6 +82,10 @@ The Jenkin Pipeline shall be defined to handle below scenario.
  As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
 
 ## SAAS Rollout Process
+* Define the Git repository for compose file for Rolling out the new image in SAAS env.
+* Maintain the compose file per Env i.e devEnv,StagingEnv or ProdEnv
+* Define Jenkin pipeline that trigger the job to run Compose file on any checkin compose file.
+
 
 
 
