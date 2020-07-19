@@ -80,9 +80,11 @@ The Jenkin Pipeline shall be defined to handle below scenario.
 
 ## Simulation:
  As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
+* VM with windows can be used without much effort.
+* Android Software Development for Android Phones
 
-## SAAS Rollout Process
-The following practice is initially laid out,but it shall needs to be improves contineously based on learning from the ongoing/future releases.
+## SAAS Roll out Process
+The following practice is initially laid out,but it shall needs to be improves continuously  based on learning from the ongoing/future releases.
 * [Best Practices for Git Branching Strategies]()
 
 
