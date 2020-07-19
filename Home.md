@@ -33,13 +33,9 @@
 
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
-
-* RFB protocols
+* [RFB protocols](https://en.wikipedia.org/wiki/RFB_protocol)
 * Poweshell remoting for windows
 * SH for Linux based system
-*
-
-
 
 #### Core-Components
 * WebView
@@ -49,17 +45,18 @@
 * Cassandra
 * RemoteDeviceHostService
 
-*[High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
+* [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
 * Openshift vs Kubernetis
 
 
-## Scalability &Availability
-* Every Service components mentioned above shall be scable to handle load and hence designed as Openshift POD to have seamless horizontal scaling and to have service availability.
+## Scalability & Availability
+* Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.
 
 ## DevOps:
 # Code checkin Git and trigger to build Application
+The Jenkin Pipeline shall be defined to handle below scenario.
 
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps/README.md)
 
