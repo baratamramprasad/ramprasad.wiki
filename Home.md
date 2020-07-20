@@ -95,6 +95,8 @@ The Jenkins Pipeline shall be defined to handle below scenario.
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps)
 
 #### [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT)
+#### [Container/POD Integration with hawkular for viewing CPU/Memery metrics](https://www.hawkular.org/docs/rest/rest-metrics.html)
+#### [Probe Integration](https://docs.openshift.com/enterprise/3.1/dev_guide/application_health.html)
 
 ## [TestAutomation:](https://github.com/baratamramprasad/ramprasad/tree/master/TestAutomation)
 
