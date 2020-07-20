@@ -87,6 +87,8 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 
 * Auntentication and Authorization:
 [OAuth2 vs SAML vs openid](https://spin.atomicobject.com/2016/05/30/openid-oauth-saml/)
+* Akka clustering vs clustering through K8S service discovery model
+I preferred the k8s based service discovery which is very easy to use.
 ## Scalability & Availability
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
 #### Note: The ** WebView ** is key component to handle the maximum load and needs to be bench-marked before other services.
