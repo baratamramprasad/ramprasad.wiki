@@ -4,9 +4,7 @@
 #### usecase 1: Tenant on boarding:
     -Create/Edit/view of tenants who can use the application.
     -Create/Edit/View Users under tenant
-    -Usage Analytics
-    -Billing
-
+    
 #### usecase 1: Authenticate user and authorization on remote Operations:
     -System shall allow only the Authorized users.
     -Assign/Remove the roles to User.
@@ -14,16 +12,27 @@
     -Privilege On Device Operation(e.g User can access the device,but can not lunch few Applications like Facebook,Bank Apps,Whats Up etc  )
 
 #### usecase 2: Device Registration by tenant:
-     - Registrar the Device.
-     - Assign the device control to another user
+     - Registrar the Device. Authenticate the Device by other means of SMS/Email.
+     - Re-Auntentication mechanism shall be provided to handle cases where Device is factory reset/IP change or etc.
+     - IP Address of Device after registration shall be updated in system on every change.
      - provide the guide lines on installation of DeviceHostService based on Device type.
+     - Multiple Users from same or different tenants can also registar same device.
 
 ### usecase 3: Access the Device through the WebView by User:
      -List the all registered devices.
      -Access the device
      -Actions On Device(Remote Operations)
+
+
+### usecase 3: Access the Device through the WebView by User when IP address of device changes or WIFI network changes:
+     -List the all registered devices.
+     -Access the device
+     -Actions On Device(Remote Operations)
+
+
 ## Constraints 
- User(s) of One tenant can not view the devices of another tenants.Visibility or access of devices are completely within Tenant.It is done with considerations on security.
+* User(s) of One tenant can not view the devices of another tenants.Visibility or access of devices are completely within Tenant.It is done with considerations on security.
+* One Device can be accessed by one user at any time.
 
 ## Assumptions 
 * Maximum of 100 tenants
@@ -35,6 +44,10 @@ The following features/functionalities are not under the scope
 * Remoting by Powershell
 * Remote terminal by SH for Linux systems
 * lunching of Application with out Preview Screen.
+* Analytics
+* Billing of tenants
+* Telemetry
+* Assign the device control to another user so that Other user can control the device.
 
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
