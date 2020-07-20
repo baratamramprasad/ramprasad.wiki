@@ -53,6 +53,7 @@ The following features/functionalities are not under the scope
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
 * [RFB protocols](https://en.wikipedia.org/wiki/RFB_protocol)
+* [RFC on RFB](https://tools.ietf.org/html/rfc6143)
 * Power shell remoting for windows
 * SH for Linux based system
 
