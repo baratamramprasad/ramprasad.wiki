@@ -70,7 +70,7 @@ Cassandra,Kafka and TennatMgmtService are grouped under [Platform](https://githu
 The following service shall be designed to run on Android, IPhone,Windows or mac-OS.
 * [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService)
 ## USE Case Realizations
-* [Scenario 1]()TBD
+* [Scenario 1](https://viewer.diagrams.net/?title=User%20Access%20the%20Device_Scenario.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fbaratamramprasad%2Framprasad%2Fmaster%2FArchitecture%2520Documents%2FUser%2520Access%2520the%2520Device_Scenario.drawio)
 * [Scenario 1]()TBD
 
 #### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
