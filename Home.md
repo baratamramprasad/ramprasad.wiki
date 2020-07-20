@@ -58,7 +58,7 @@ The following features/functionalities are not under the scope
 #### Core-Components
 The following components are  Micro-service that are deployed as Openshift Container or POD.Each of the below service can be run as Docker and/or openshift container.
 * [WebView](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/webview/README.md)
-* [DeviceRegistration](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/DeviceRegistration/README.md)
+* [DeviceRegistration](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/DeviceRegistration)
 * [ReadServer](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/readserver/README.md)
 * [TenantMgmtService](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/platform/README.md)
 * [Cassandra](https:/github.com/baratamramprasad/ramprasad/blob/master/Microservices/platform/README.md)
