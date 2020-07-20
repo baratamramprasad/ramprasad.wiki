@@ -73,6 +73,7 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 * [Scenario 1]()TBD
 
 #### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
+
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
    Postgress is good enough to store about the data for more than 100M devices.But to have high availability of this service, we shall need to have primary and standby postgress service.we shall need to implement the monitoring service to switch over on failures.
