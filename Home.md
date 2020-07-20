@@ -84,6 +84,8 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 * SpringBoot vs Dropwizard
   -Both are equally good.Dropwizard is very lighter and having lesser foot print.But I prefer Spring Boot for its seamless integration with third party S/w and it provides good unit test frameworks.Being simple to implement the JUNIT, Developer life will be easy to have it.
 
+* Auntentication and Authorization:
+[OAuth2 vs SAML vs openid](https://spin.atomicobject.com/2016/05/30/openid-oauth-saml/)
 ## Scalability & Availability
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
 #### Note: The ** WebView ** is key component to handle the maximum load and needs to be bench-marked before other services.
