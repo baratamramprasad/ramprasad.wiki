@@ -59,9 +59,11 @@ The following features/functionalities are not under the scope
 The following components are  Micro-service that are deployed as Openshift Container or POD.Each of the below service can be run as Docker and/or openshift container.
 * [WebView](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/webview/README.md)
 * [DeviceRegistration](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/DeviceRegistration)
-* [ReadServer](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/readserver/README.md)
-* [TenantMgmtService](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/platform/README.md)
-* [Cassandra](https:/github.com/baratamramprasad/ramprasad/blob/master/Microservices/platform/README.md)
+* [ReadServer](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/ReadServer)
+* [TenantMgmtService](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform/TenantMgmtService)
+* [Cassandra](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform/Cassandra)
+
+Cassandra,Kafka and TennatMgmtService are grouped under [Platform](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform) Services.
 
 The following service shall be designed to run on Android, IPhone,Windows or mac-OS.
 * [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService/README.md)
