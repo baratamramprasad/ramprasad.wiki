@@ -48,7 +48,7 @@ The following features/functionalities are not under the scope
 * Billing of tenants
 * Telemetry
 * Assign the device control to another user so that Other user can control the device.
-* User access based on Authorization and authentication  is not considered now.(OAuth2 vs Saml details not captured now)
+* Device activation by SMS/Email from user is not considered now.
 
 ## High Level Design
 * The Solution based on the RFB protocols for enabling the accessing the Device by Remote.To enable this, Host service,called as RemoteDeviceHostService shall be run in Device that to be accessed remotely.But the design is not restricted to RFB only,can be extended to include other mechanisms to enable the remoting. There are following various mechanisms to enable the remoting.
