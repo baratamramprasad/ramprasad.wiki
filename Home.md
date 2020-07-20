@@ -57,7 +57,7 @@ The following features/functionalities are not under the scope
 
 #### Core-Components
 The following components are  Micro-service that are deployed as Openshift Container or POD.Each of the below service can be run as Docker and/or openshift container.
-* [WebView](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/webview/README.md)
+* [WebView](https://github.com/baratamramprasad/ramprasad/blob/master/Microservices/webview)
 * [DeviceRegistration](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/DeviceRegistration)
 * [ReadServer](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/ReadServer)
 * [TenantMgmtService](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform/TenantMgmtService)
@@ -66,7 +66,7 @@ The following components are  Micro-service that are deployed as Openshift Conta
 Cassandra,Kafka and TennatMgmtService are grouped under [Platform](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform) Services.
 
 The following service shall be designed to run on Android, IPhone,Windows or mac-OS.
-* [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService/README.md)
+* [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService)
 
 #### [High Level Design](https://github.com/baratamramprasad/ramprasad/wiki/HL-Design)
 ## Alternate Designs Considered:
@@ -87,11 +87,11 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 #### Code checkin Git and trigger to build Application
 The Jenkin Pipeline shall be defined to handle below scenario.
 
-[Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps/README.md)
+[Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps)
 
-#### [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT/README.md)
+#### [Deployment To SaaS](https://github.com/baratamramprasad/ramprasad/tree/master/SAAS_DEPLOYMENT)
 
-## TestAutomation:
+## [TestAutomation:](https://github.com/baratamramprasad/ramprasad/tree/master/TestAutomation)
 
 ## Simulation:
  As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
