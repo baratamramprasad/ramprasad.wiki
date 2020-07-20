@@ -98,6 +98,8 @@ The Jenkins Pipeline shall be defined to handle below scenario.
 
 ## [TestAutomation:](https://github.com/baratamramprasad/ramprasad/tree/master/TestAutomation)
 
+#### Performance Testing
+* Every Microservice shall be tested and bench marked for latency(response of request,time to process kafka topic etc),throughput(number of requests per min,Number of kafka messages per min) and load handling(number of user and devices for given memory and CPU configuration)
 ## Simulation:
  As business expands and team expands,we shall need to have invest on Simulation to save cost on buying the read Devices.The need of the actual Devices will increasingly expanded as more teams(including QA) will work in parallel in multiple features.In that case Simulation will not only save the cost,but also make easy to deploy and run Automation Suite.
 * VM with windows can be used without much effort.
