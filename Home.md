@@ -11,12 +11,12 @@
     -Grant/Revoke the access to Device.
     -Privilege On Device Operation(e.g User can access the device,but can not lunch few Applications like Facebook,Bank Apps,Whats Up etc  )
 
-#### usecase 2: Device Registration by tenant:
+#### usecase 2: Device Registration :
      - Registrar the Device. Authenticate the Device by other means of SMS/Email.
-     - Re-Auntentication mechanism shall be provided to handle cases where Device is factory reset/IP change or etc.
+     - Re-Authentication mechanism shall be provided to handle cases where Device is factory reset/IP change or etc.
      - IP Address of Device after registration shall be updated in system on every change.
      - provide the guide lines on installation of DeviceHostService based on Device type.
-     - Multiple Users from same or different tenants can also registar same device.
+     - Multiple Users from same or different tenants can also registrar same device.
 
 ### usecase 3: Access the Device through the WebView by User:
      -List the all registered devices.
@@ -41,7 +41,7 @@
 
 ## Scope:
 The following features/functionalities are not under the scope
-* Remoting by Powershell
+* Remoting by Power shell
 * Remote terminal by SH for Linux systems
 * lunching of Application with out Preview Screen.
 * Analytics
@@ -76,21 +76,21 @@ The following service shall be designed to run on Android, IPhone,Windows or mac
 
 ## Alternate Designs Considered:
 * Postgress vs Cassandra
-   Postgress is good enough to store about the data for more than 100M devices.But to have high availability of this service, we shall need to have primary and standby postgress service.we shall need to implement the monitoring service to switch over on failures.
-   On the other hand, Cassandra cluster is simple and with minimum 3 nodes, we can get high availability.Also CSQL(Cassandra SQL) is quite similar to SQL and learning curve is shorter for classic RDBMS developers.
+   -Postgress is good enough to store about the data for more than 100M devices.But to have high availability of this service, we shall need to have primary and standby postgress service.we shall need to implement the monitoring service to switch over on failures.
+   -On the other hand, Cassandra cluster is simple and with minimum 3 nodes, we can get high availability.Also CSQL(Cassandra SQL) is quite similar to SQL and learning curve is shorter for classic RDBMS developers.
 * Openshift vs Kubernetis
-   Both are good enough for SaaS deployement.But Open shift is easy to learn and based on kubernetis with its enhanced UI.Undersground technology is same.Both are fine.Both are equallyIy looks good.I prefer openshift for its easy UI.
+   -Both are good enough for SaaS deployement.But Open shift is easy to learn and based on kubernetis with its enhanced UI.Undersground technology is same.Both are fine.Both are equallyIy looks good.I prefer openshift for its easy UI.
  
 * SpringBoot vs Dropwizard
-  Both are equally good.Dropwizard is very lighter and having lesser foot print.But I prefer Spring Boot for its seamless integration with third party S/w and it provides good unit test frameworks.Being simple to implement the JUNIT, Developer life will be easy to have it.
+  -Both are equally good.Dropwizard is very lighter and having lesser foot print.But I prefer Spring Boot for its seamless integration with third party S/w and it provides good unit test frameworks.Being simple to implement the JUNIT, Developer life will be easy to have it.
 
 ## Scalability & Availability
 * Every Service components mentioned above shall be scalable to handle load and hence designed as Open shift POD to have seamless horizontal scaling and to have service availability.I have added scafolding for DeviceRegistration Microservice based on Spring Boot.
-#### Note: The ** WebView ** is key component to handle the maximum load and needs to be Benchmarked before other services.
+#### Note: The ** WebView ** is key component to handle the maximum load and needs to be bench-marked before other services.
 
 ## DevOps:
-#### Code checkin Git and trigger to build Application
-The Jenkin Pipeline shall be defined to handle below scenario.
+#### Code check in Git and trigger to build Application
+The Jenkins Pipeline shall be defined to handle below scenario.
 
 [Jenkin use case](https://github.com/baratamramprasad/ramprasad/blob/master/DevOps)
 
