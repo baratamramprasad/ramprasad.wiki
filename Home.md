@@ -68,7 +68,7 @@ The following components are  Micro-service that are deployed as Openshift Conta
 Cassandra,Kafka and TennatMgmtService are grouped under [Platform](https://github.com/baratamramprasad/ramprasad/tree/master/Microservices/Platform) Services.
 
 The following service shall be designed to run on Android, IPhone,Windows or mac-OS.
-* [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/blob/master/HostRemotingService)
+* [RemoteDeviceHostService](https://github.com/baratamramprasad/ramprasad/tree/master/RemoteDeviceHostService)
 ## USE Case Realizations
 * [Scenario 1- User lunches the remote view](https://viewer.diagrams.net/?title=User%20Access%20the%20Device_Scenario.drawio#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fbaratamramprasad%2Framprasad%2Fmaster%2FArchitecture%2520Documents%2FUser%2520Access%2520the%2520Device_Scenario.drawio)
 * [Scenario 2 Device registration]()TBD
